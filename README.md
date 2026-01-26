@@ -1,35 +1,36 @@
 📚 BibliotecaDigital
+
 Descripción general
 
 BibliotecaDigital es una aplicación web CRUD desarrollada con Spring Boot y Thymeleaf que permite a los usuarios gestionar su biblioteca personal y registrar sus lecturas.
 
 El proyecto sigue una arquitectura MVC, con lógica de negocio clara y persistencia de datos mediante JPA.
 
-Funcionalidades principales
+- Funcionalidades principales
 
-Gestión de usuarios
+- Gestión de usuarios
 
-Autenticación y control del usuario logado
+- Autenticación y control del usuario logado
 
-Registro de lecturas
+- Registro de lecturas
 
-Edición y eliminación de libros
+- Edición y eliminación de libros
 
 Filtros por:
 
-Autor
+- Autor
 
-Género
+- Género
 
-Fechas
+- Fechas
 
-Estadísticas de lecturas:
+- Estadísticas de lecturas:
 
-Mensuales
+- Mensuales
 
-Anuales
+- Anuales
 
-Aspectos técnicos destacados
+- Aspectos técnicos destacados
 
 Arquitectura MVC con:
 
@@ -51,14 +52,14 @@ Gestión de sesión y usuario autenticado
 
 Tecnologías utilizadas
 
-Java
+- Java
 
-Spring Boot
+- Spring Boot
 
-Spring Security
+- Spring Security
 
-Thymeleaf
+- Thymeleaf
 
-JPA / Hibernate
+- JPA / Hibernate
 
-Base de datos relacional
+- Base de datos relacional
